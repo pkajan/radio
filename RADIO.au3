@@ -270,7 +270,7 @@ Func _main()
 				buttonsStyler($Button_5)
 
 			Case $Button_6
-				$lastPlayUrl = "https://icecast.stv.livebox.sk/regina-ba_128.mp3"
+				$lastPlayUrl = "https://icecast.stv.livebox.sk/regina-bb_128.mp3"
 				_playStation($lastPlayUrl)
 				$playing = True
 				$stopped = False
